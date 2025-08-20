@@ -1,0 +1,95 @@
+[
+  {
+    "statement": "Determine all real numbers \\alpha such that, for every positive integer n, the integer \\lfloor \\alpha \\rfloor + \\lfloor 2\\alpha \\rfloor + \\cdots + \\lfloor n\\alpha \\rfloor \\text{ is a multiple of } n."
+  },
+  {
+    "statement": "Let n be a positive integer. Find the minimum possible value of S = 2^0x_0^2 + 2^1x_1^2 + \\cdots + 2^n x_n^2, \\text{ where } x_0, x_1, \\ldots, x_n \\text{ are nonnegative integers such that } x_0 + x_1 + \\cdots + x_n = n."
+  },
+  {
+    "statement": "Decide whether for every sequence (a_n) of positive real numbers, \\frac{3a_1 + 3a_2 + \\cdots + 3a_n}{(2a_1+2a_2+\\cdots+2a_n)^2} < \\frac{1}{2024} \\text{ is true for at least one positive integer } n."
+  },
+  {
+    "statement": "Let \\mathbb{Z}_{>0} be the set of all positive integers. Determine all subsets S of \\{2^0, 2^1, 2^2, \\ldots\\} for which there exists a function f:\\mathbb{Z}_{>0}\\to \\mathbb{Z}_{>0} such that S = \\{ f(a+b) - f(a) - f(b) \\mid a,b \\in \\mathbb{Z}_{>0} \\}."
+  },
+  {
+    "statement": "Find all periodic sequences a_1, a_2, \\ldots \\text{ of real numbers such that for all } n \\geq 1: \\; a_{n+2} + a_n^2 = a_n + a_{n+1}^2 \\quad \\text{and} \\quad |a_{n+1} - a_n| \\leq 1."
+  },
+  {
+    "statement": "Let a_0, a_1, a_2, \\ldots \\text{ be an infinite strictly increasing sequence of positive integers such that for each } n \\geq 1, \\; a_n \\in \\left( \\frac{a_{n-1}+a_{n+1}}{2}, \\sqrt{a_{n-1}a_{n+1}} \\right). \\; \\text{Define } b_n = \\begin{cases} A & \\text{if } a_n = \\frac{a_{n-1}+a_{n+1}}{2}, \\\\ G & \\text{otherwise}. \\end{cases} \\; \\text{Prove there exist } n_0,d > 0 \\text{ such that } b_{n+d} = b_n \\text{ for all } n \\geq n_0."
+  },
+  {
+    "statement": "Let \\mathbb{Q} \\text{ be the set of rational numbers. A function } f:\\mathbb{Q}\\to\\mathbb{Q} \\text{ is called aquaesulian if for every } x,y \\in \\mathbb{Q}, f(x+f(y)) = f(x)+y \\text{ or } f(f(x)+y) = x+f(y). \\; \\text{Show that there exists an integer } c \\text{ such that for any aquaesulian function, there are at most } c \\text{ distinct values of } f(r)+f(-r). \\; \\text{Find the smallest such } c."
+  },
+  {
+    "statement": "Let p \\neq q be coprime positive integers. Determine all infinite sequences a_1,a_2,\\ldots of positive integers such that for all n \\geq 1: \\; \\max(a_n,\\ldots,a_{n+p}) - \\min(a_n,\\ldots,a_{n+p}) = p \\quad \\text{and} \\quad \\max(a_n,\\ldots,a_{n+q}) - \\min(a_n,\\ldots,a_{n+q}) = q."
+  },
+  {
+    "statement": "Let n be a positive integer. A class of n students run n races. A student is eligible for a rating (a,b) if they finish in the top b in at least a races. Their final score is \\max(a-b). Find the maximum possible sum of scores of all n students."
+  },
+  {
+    "statement": "Let n be a positive integer. The integers 1,2,\\ldots,n^2 are written on an n\\times n board. For every divisor d of n, the d-division partitions the board into (n/d)^2 disjoint d\\times d sub-boards. We call n cool if there is an arrangement such that for each 1<d<n, the sum in each d\\times d sub-board is not divisible by d. Determine all even cool numbers."
+  },
+  {
+    "statement": "Let n be a positive integer. There are 2n knights at a round table, arranged in n pairs. Each pair wishes to shake hands but can only do so when adjacent. Every minute, one adjacent pair swaps. Find the minimum number of swaps needed so that all pairs can eventually shake hands regardless of the initial arrangement."
+  },
+  {
+    "statement": "Turbo the snail plays on a 2024\\times 2023 board with 2022 hidden monsters, one in each row except the first and last, with at most one per column. Turbo starts in row 1 and moves step by step. If he hits a monster, he restarts; otherwise, reaching row 2024 ends the game. Find the minimum n such that Turbo has a guaranteed strategy to succeed by his n-th attempt."
+  },
+  {
+    "statement": "Let N be a positive integer. Geoff and Ceri play a game: start with numbers 1,\\ldots,N. Players alternately choose (k,n) with k\\geq 0 and n on the board, erasing all s with 2^k\\mid n-s. The player erasing the last number loses. Determine all N for which Geoff has a winning strategy."
+  },
+  {
+    "statement": "Let n,T be positive integers. James has 4n marbles labeled 1,\\ldots,4n and places them equally balanced on a scale. Andrew may move marbles across sides while keeping imbalance at most T. Find the minimum T such that Andrew can transfer all marbles to the opposite side regardless of James’s initial placement."
+  },
+  {
+    "statement": "Let a_1,a_2,\\ldots \\text{ be an infinite sequence of positive integers. For some } N, \\; a_n = \\text{ number of occurrences of } a_{n-1} \\text{ in } a_1,\\ldots,a_{n-1} \\text{ for all } n>N. \\; \\text{Prove that either } (a_1,a_3,a_5,\\ldots) \\text{ or } (a_2,a_4,a_6,\\ldots) \\text{ is eventually periodic."
+  },
+  {
+    "statement": "Let n be a positive integer. On an n\\times n board, initially only the top-left cell is black. An operation consists of picking a 2\\times 2 square with exactly one black cell and colouring the other three black. Determine all n for which the whole board can be blackened."
+  },
+  {
+    "statement": "Let ABCD be a cyclic quadrilateral with AC<BD<AD and \\angle DBA < 90^\\circ. Point E lies on the line through D parallel to AB such that AC=DE. Point F lies on the line through A parallel to CD such that BD=AF. Prove that the perpendicular bisectors of BC and EF intersect on the circumcircle of ABCD."
+  },
+  {
+    "statement": "Let ABC be a triangle with AB<AC<BC and incenter I. Let \\omega be its incircle. Let X on BC such that line through X parallel to AC is tangent to \\omega, and Y on BC such that line through Y parallel to AB is tangent to \\omega. Let AI meet circumcircle again at P. Let K,L be midpoints of AC,AB. Prove that \\angle KIL + \\angle YPX = 180^\\circ."
+  },
+  {
+    "statement": "Let ABCDE be a convex pentagon with M midpoint of AB. Suppose AB is tangent to circumcircle of CME at M. Suppose D lies on circumcircles of AME and BMC. Lines AD and ME meet at K; lines BD and MC meet at L. Points P,Q lie on EC such that \\angle PDC = \\angle EDQ = \\angle ADB. Prove that KP, LQ, and MD are concurrent."
+  },
+  {
+    "statement": "Let ABCD be a trapezoid with AB\\parallel CD and AB<CD. Lines AD and BC meet at P. Let X on circumcircle of ABC with PX=PC, and Y on circumcircle of ABD with PY=PD. Let AX and BY meet at Q. Prove that PQ\\parallel AB."
+  },
+  {
+    "statement": "Let ABC be a triangle with incenter I. Let \\Omega be circumcircle of BIC. Let K on BC such that \\angle BAK < \\angle KAC. The angle bisector of \\angle BKA meets \\Omega at W,X; the angle bisector of \\angle CKA meets \\Omega at Y,Z. Prove that \\angle WAY = \\angle ZAX."
+  },
+  {
+    "statement": "Let ABC be an acute triangle with AB<AC. Let \\Gamma be its circumcircle. Let X,Y on \\Gamma such that XY and BC meet on external angle bisector of \\angle BAC. Tangents at X,Y meet at T. Lines TX,TY meet BC at U,V. Let J be excenter of \\triangle TUV opposite T. Prove that AJ bisects \\angle BAC."
+  },
+  {
+    "statement": "Let ABC be a triangle with incenter I and AB<AC<BC. Let AI,BI,CI meet circumcircle again at M_A,M_B,M_C. Let D=AI\\cap BC. Let X=BM_C\\cap CM_B. Suppose circumcircles of XMBM_C and XBC meet again at S. Lines BX,CX meet circumcircle of SXM_A at P,Q. Prove that circumcenter of SID lies on PQ."
+  },
+  {
+    "statement": "Let ABC be a triangle with AB<AC<BC, and D on BC. Let E on circumcircle of ABC such that \\angle BAD = \\angle EAC. Let I,I_B,I_C,J_B,J_C be incenters of ABC,ABD,ADC,ABE,AEC. Prove that I_B,I_C,J_B,J_C are concyclic iff AI, I_BJ_C, and J_BI_C concur."
+  },
+  {
+    "statement": "Find all positive integers n such that for all divisors d of n, either d+1\\mid n or d+1 is prime."
+  },
+  {
+    "statement": "Determine all finite nonempty sets S of positive integers such that for every a,b\\in S there exists c\\in S with a\\mid b+2c."
+  },
+  {
+    "statement": "Determine all sequences a_1,a_2,\\ldots of positive integers such that for all m\\leq n, the arithmetic and geometric means of a_m,\\ldots,a_n are integers."
+  },
+  {
+    "statement": "Determine all pairs (a,b) of positive integers such that there exist g,N with \\gcd(a^n+b,b^n+a)=g \\; \\forall n\\geq N."
+  },
+  {
+    "statement": "Let S be a finite set of primes. Let 1=b_1<b_2<\\cdots be the sequence of integers with prime divisors in S. Prove that for all but finitely many n, there exist a_1,\\ldots,a_n with \\sum_{i=1}^n \\frac{a_i}{b_i} = \\sum_{i=1}^n \\frac{1}{b_i}."
+  },
+  {
+    "statement": "Let n be a positive integer. A polynomial P with integer coefficients is n-good if there exists a quadratic polynomial Q with integer coefficients such that Q(k)(P(k)+Q(k)) is never divisible by n for any integer k. Determine all n such that every integer polynomial is n-good."
+  },
+  {
+    "statement": "Let f:\\mathbb{Z}_{>0}\\to\\mathbb{Z}_{>0} such that f(mn)^2 = f(m^2)f(f(n))f(mf(n)) \\iff \\gcd(m,n)=1. \\; For each n, determine all possible f(n)."
+  }
+]

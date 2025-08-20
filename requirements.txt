@@ -1,0 +1,11 @@
+openai>=1.40.0
+pydantic>=2.7.0
+datasets>=2.19.0
+sacrebleu>=2.4.0
+matplotlib>=3.8.0
+pandas>=2.2.0
+numpy>=1.26.0
+tqdm>=4.66.0
+orjson>=3.10.0
+colorama>=0.4.6
+seaborn>=0.13.0
